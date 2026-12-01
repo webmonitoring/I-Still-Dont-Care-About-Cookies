@@ -21414,6 +21414,10 @@ const rules = {
     s: "#consent[role=dialog]{display:none!important}",
   },
 
+  "support.microsoft.com": {
+    s: "#smcTeachingCalloutPopover{display:none!important}",
+  },
+
   "sweetseeds.com": {
     s: ".apc_modal,body:has(.apc_modal)>.modal-backdrop{display:none !important}body.modal-open:has(.apc_modal){overflow:auto !important;padding-right:0 !important}",
   },
