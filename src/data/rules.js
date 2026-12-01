@@ -14901,7 +14901,10 @@ const rules = {
   "hoyolab.com": { s: ".mihoyo-cookie-tips{display:none !important}" },
   "traefik.io": { s: ".site-footer ~ div{display:none !important}" },
   "chrono24.de": { j: "5" },
-  "chrono24.com": { j: "5" },
+  "chrono24.com": {
+    s: "c24-onboarding-tooltip{display:none!important}",
+    j: "5",
+  },
   "chrono24.ch": { j: "5" },
   "chrono24.pl": { j: "5" },
   "chrono24.com.gr": { j: "5" },
