@@ -21406,6 +21406,10 @@ const rules = {
     s: ".o-pwa-modal-overlay:has(.c-pwa-reauth-modal){display:none!important}body.is-preventing-body-scroll:has(.c-pwa-reauth-modal){overflow:auto!important;position:static!important}",
   },
 
+  "walmart.com": {
+    s: "nav[aria-label=\"Account and Cart\"] [class*=\"HighlightLayoutManager_\"]{display:none!important}",
+  },
+
   "worldofseeds.com": {
     s: "#fancybox-wrap:has(#newsletter-popup),#fancybox-overlay:has(~#fancybox-wrap #newsletter-popup){display:none!important}",
   },
