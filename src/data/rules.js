@@ -21370,6 +21370,10 @@ const rules = {
     s: "#cs_preview_popup,#cs_preview_popup_button{display:none!important}html.cbcs-ready,html.cbcs-ready body{overflow:auto!important}",
   },
 
+  "jeunessemedicalspa.com": {
+    s: "#pop-convert-app{display:none!important}",
+  },
+
   "kiddiestore.ro": {
     s: ".fancybox-container.-g-widget-fbHolder,.ckPolicyGomag{display:none!important}body.fancybox-active{overflow:auto!important}body.compensate-for-scrollbar{margin-right:0!important}",
   },
