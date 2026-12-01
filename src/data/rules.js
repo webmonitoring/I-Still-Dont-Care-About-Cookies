@@ -13010,7 +13010,9 @@ const rules = {
     s: ".dm--cookie-consent-banner{display:none !important}",
   },
   "ichbindeinauto.de": { j: "5" },
-  "ae.com": { s: 'div[class*="snackbar-container"]{display:none !important}' },
+  "ae.com": {
+    s: 'div[class*="snackbar-container"],.flyout[data-id="modalFlyoutFeaturedOffers"],.flyout.flyout-onboarding,.br-weblayer-host--email-consent{display:none !important}',
+  },
   "wiking.de": { s: "#nagme{display:none !important}" },
   "befunky.com": { s: ".toast--bottom-left{display:none !important}" },
   "nabytek-aldo.cz": { c: 166 },
