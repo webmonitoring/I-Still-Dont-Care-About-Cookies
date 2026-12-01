@@ -5281,7 +5281,10 @@ const rules = {
   },
   "ca-mobile.com": { s: "#bannerDiv{display:none !important}" },
   "azoresgetaways.com": { j: "5" },
-  "researchgate.net": { j: "6" },
+  "researchgate.net": {
+    s: "#rg-us-cookie-banner{display:none!important}",
+    j: "6",
+  },
   "bango.com": {
     s: '#__next > div > div > div > div[style*="height"]{display:none !important}',
   },
@@ -7122,7 +7125,9 @@ const rules = {
     s: "[data-widget=cookieBubble],.uw_f1a,.p3.p4{display:none!important}",
   },
   "head-fi.org": { c: 11 },
-  "tradingview.com": { s: "#overlap-manager-root{display:none!important}" },
+  "tradingview.com": {
+    s: "#overlap-manager-root,[data-qa-id=\"ui-lib-PopupDialog\"]{display:none!important}",
+  },
   "pcmweb.nl": { j: "5" },
   "webastoconnect.com": { s: ".alert.ecc.show-ecc{display:none !important}" },
   "jobnet.dk": { j: "5" },
@@ -14046,7 +14051,7 @@ const rules = {
   "uni-rostock.de": { s: ".data-consent{display:none !important}" },
   "allocine.fr": { j: "5" },
   "algolia.com": {
-    s: '#__next > div[class*="fixed"]{display:none !important}',
+    s: "#__next > div[class*=\"fixed\"],#agentforce-facade-container{display:none !important}",
   },
   "caseking.de": { j: "5" },
   "plati.market": { c: 3 },
@@ -15549,7 +15554,7 @@ const rules = {
   },
   "posylka.de": { j: "5" },
   "europa.eu": {
-    s: "#edp-cookies-banner,.customCookie,#ec-survey-pop-up-overlay,#ec-survey-pop-up-container-wrapper{display:none !important}",
+    s: "#edp-cookies-banner,.customCookie,#ec-survey-pop-up-overlay,#ec-survey-pop-up-container-wrapper,#legal-notice-popup,#legal_notice_overlay{display:none !important}html.modal-open:has(#legal-notice-popup),html.modal-open:has(#legal-notice-popup) body{overflow:auto !important}",
     j: "5",
   },
   "soundsmag.com": {
@@ -17415,7 +17420,9 @@ const rules = {
   "spoutible.com": {
     s: ".cookie-alert-modal,.modal-backdrop{display:none !important}",
   },
-  "krasserstoff.com": { s: "#messageboard{display:none !important}" },
+  "krasserstoff.com": {
+    s: "#messageboard,#bottom-bar:has(section[aria-label=\"Cookie Banner\"]),body>div[role=dialog][id^=radix-][class*=\"top-1/2\"],body:has(>div[role=dialog][id^=radix-][class*=\"top-1/2\"])>div[data-state=open].absolute.inset-0{display:none !important}body[data-scroll-locked]{overflow:auto !important;pointer-events:auto !important}",
+  },
   "mvideo.ru": { s: "mvid-cookie-notification{display:none !important}" },
   "chipsnsips.com": { s: ".third-party-optin{display:none !important}" },
   "caf.com": { s: "#cafModal{display:none !important}" },
@@ -17848,7 +17855,7 @@ const rules = {
   },
   "funmail2u.de": { s: "td > #message{display:none !important}" },
   "perplexity.ai": {
-    s: ".fixed.bottom-sm.left-sm.bg-background{display:none !important}",
+    s: ".fixed.bottom-sm.left-sm.bg-background{display:none !important}[role=dialog]:has(>[data-testid=consent-dialog]){display:none!important}",
   },
   "pkgs.org": {
     s: "#consent-notice{display:none!important;visibility:hidden!important;pointer-events:none!important}",
@@ -21279,6 +21286,122 @@ const rules = {
 
   "sabadell.cat": {
     s: ".tm-consent{display:none !important}",
+  },
+
+  "adidas.co.nz": {
+    s: "astro-island[props*=\"BEHAVIOURAL\"] #account-portal-authn-modal{display:none !important}html[data-stripes-modal-open=true],html[data-stripes-modal-open=true] body{overflow:auto !important}",
+  },
+
+  "bloomberg.com": {
+    s: "[id^=sp_message_container_],iframe[id^=sp_message_iframe_]{display:none!important}html.sp-message-open{overflow:auto!important}",
+  },
+
+  "bloombergindustry.com": {
+    s: "div[id^=\"sp_message_container_\"]{display:none!important}html.sp-message-open,html.sp-message-open body{overflow:auto!important}",
+  },
+
+  "cambridgeretirementma.gov": {
+    s: ".xtra-cookie{display:none!important}",
+  },
+
+  "clinicaltrials.gov": {
+    s: ".QSIPopOver{display:none!important}",
+  },
+
+  "cloud.com": {
+    s: "aside.dg-consent-banner{display:none!important}",
+  },
+
+  "costco.ca": {
+    s: "#costco-consent-manager{display:none!important}",
+  },
+
+  "currys.co.uk": {
+    s: "#one-to-one-initiation,iframe.one-to-one-initiation-popup{display:none!important}",
+  },
+
+  "datasaur.ai": {
+    s: "rawr-consent{display:none !important}",
+  },
+
+  "desgagnes.com": {
+    s: "#mx-host{display:none!important}",
+  },
+
+  "deviniti.com": {
+    s: "div[class^=\"PostHogSurvey-\"]{display:none!important}",
+  },
+
+  "get-thirsty.com": {
+    s: "#gm_age_preview_img.gminfoTechmodal{display:none!important}body.gminfotech_scroll{overflow:auto!important}",
+  },
+
+  "gfi.ai": {
+    s: ".gfi-lnav-scrim,.gfi-lnav-flyout{display:none!important}.gfi-lnav.is-open{width:var(--gfi-lnav-rail)!important;box-shadow:none!important}.gfi-lnav.is-open .gfi-lnav__brand{width:54px!important}.gfi-lnav.is-open .gfi-lnav__list,.gfi-lnav.is-open .gfi-lnav__utils{opacity:0!important;visibility:hidden!important}.gfi-lnav.is-open button.gfi-lnav__tab{transform:none!important;background:var(--gfi-lnav-bg-2)!important;color:var(--gfi-lnav-text)!important;border-color:var(--gfi-lnav-line)!important}.gfi-lnav.is-open button.gfi-lnav__burger{opacity:1!important}",
+  },
+
+  "halite.no": {
+    s: "shopify-forms-embed[id^=\"app-embed-container\"]{display:none!important}",
+  },
+
+  "heygen.com": {
+    s: "[data-cookie-consent-card]{display:none!important}",
+  },
+
+  "iclasspro.com": {
+    s: "customer-portal-consent-banner{display:none!important}",
+  },
+
+  "icoanedeargint.ro": {
+    s: "#cs_preview_popup,#cs_preview_popup_button{display:none!important}html.cbcs-ready,html.cbcs-ready body{overflow:auto!important}",
+  },
+
+  "kiddiestore.ro": {
+    s: ".fancybox-container.-g-widget-fbHolder,.ckPolicyGomag{display:none!important}body.fancybox-active{overflow:auto!important}body.compensate-for-scrollbar{margin-right:0!important}",
+  },
+
+  "nike.com.hk": {
+    s: ".subscribe-pup-up,.login_black_opacity,#guestLogin{display:none!important}",
+  },
+
+  "paintedinaddition.com": {
+    s: "body>modal-widget,#malltail-global-shopping{display:none !important}",
+  },
+
+  "royalqueenseedsshop.com": {
+    s: "#access-popup{display:none !important}body.age-verification-open{overflow:auto !important}",
+  },
+
+  "sarvam.ai": {
+    s: "astro-island[component-url*=\"/CookieConsent.\"]{display:none !important}",
+  },
+
+  "shop-apotheke.at": {
+    s: ".base-Modal-root:has(input[name=email]),#sae-conversational-widget{display:none!important}body:has(.base-Modal-root input[name=email]){overflow:auto!important}",
+  },
+
+  "superintern.ai": {
+    s: "#consent[role=dialog]{display:none!important}",
+  },
+
+  "sweetseeds.com": {
+    s: ".apc_modal,body:has(.apc_modal)>.modal-backdrop{display:none !important}body.modal-open:has(.apc_modal){overflow:auto !important;padding-right:0 !important}",
+  },
+
+  "synthesia.io": {
+    s: ".popup-wrapper[popup-default]{display:none!important}",
+  },
+
+  "ugreen.com": {
+    s: "pandectes-cmp,#pandectes-banner{display:none!important}",
+  },
+
+  "urbanoutfitters.com": {
+    s: ".o-pwa-modal-overlay:has(.c-pwa-reauth-modal){display:none!important}body.is-preventing-body-scroll:has(.c-pwa-reauth-modal){overflow:auto!important;position:static!important}",
+  },
+
+  "worldofseeds.com": {
+    s: "#fancybox-wrap:has(#newsletter-popup),#fancybox-overlay:has(~#fancybox-wrap #newsletter-popup){display:none!important}",
   },
 
 // end of const rules
