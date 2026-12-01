@@ -13509,7 +13509,10 @@ const rules = {
   "impress.co.jp": { s: "#ipc_cookie_confirmation{display:none !important}" },
   "elkjop.no": { j: "5" },
   "mironet.cz": { j: "5" },
-  "nike.com": { j: "5" },
+  "nike.com": {
+    s: ".geo-mismatch-modal{display:none!important}body.nds-no-scroll:has(.geo-mismatch-modal){position:static!important;overflow:auto!important}",
+    j: "5",
+  },
   "deichmann.com": { j: "5" },
   "studio.benq.com": { j: "5" },
   "chase.co.uk": { j: "5" },
