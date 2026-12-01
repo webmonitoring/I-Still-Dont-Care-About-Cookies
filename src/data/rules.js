@@ -21302,6 +21302,10 @@ const rules = {
     s: "#lv-sign-in-toast-overlay{display:none!important}",
   },
 
+  "blenrephcp.com": {
+    s: ".gsk-consent-v2-modal{display:none!important}html:has(.gsk-consent-v2-modal),html:has(.gsk-consent-v2-modal) body{overflow:auto!important}",
+  },
+
   "bloomberg.com": {
     s: "[id^=sp_message_container_],iframe[id^=sp_message_iframe_]{display:none!important}html.sp-message-open{overflow:auto!important}",
   },
