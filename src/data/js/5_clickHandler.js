@@ -517,7 +517,8 @@ function getSelector(host) {
             "#cookies-accept"
           );
         case "chrono24":
-          return ".js-cookie-accept-required";
+          // The consent dialog has no reject option and its Settings button opens nothing.
+          return "dialog[open] .js-consent-accept-all";
         case "winparts":
           return ".cookie-consent-active .selectie-toestaan";
         case "onleihe":
@@ -2482,11 +2483,8 @@ function getSelector(host) {
 
     case "nike.com":
       return _if(
-        ".cookie-dialog-base",
-        "FLAG:ALL-MATCHES",
-        '[data-testid="cookie-modal-content"] [value="false"]',
-        "FLAG:SINGLE-MATCH",
-        'button[data-testid="confirm-choice-button"]'
+        '[data-testid="cookie-modal-root"]',
+        '[data-testid="cookie-modal-root"] [data-testid="modal-decline-button"]'
       );
     case "jobs.nike.com":
       return _chain(
