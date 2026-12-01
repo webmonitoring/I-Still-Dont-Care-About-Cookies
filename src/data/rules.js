@@ -21410,6 +21410,10 @@ const rules = {
     s: ".popup-wrapper[popup-default]{display:none!important}",
   },
 
+  "udlejning.cej.dk": {
+    s: "#headlessui-portal-root [role=dialog]:has(input[name=marketingAccepted]){display:none!important}html:has(input[name=marketingAccepted]){overflow:auto!important}",
+  },
+
   "ugreen.com": {
     s: "pandectes-cmp,#pandectes-banner{display:none!important}",
   },
