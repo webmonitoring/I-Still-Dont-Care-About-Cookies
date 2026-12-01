@@ -21362,6 +21362,14 @@ const rules = {
     s: "[data-cookie-consent-card]{display:none!important}",
   },
 
+  "hizentra.com": {
+    s: "dialog.entry-modal[data-consent-host]{display:none!important}body:has(dialog.entry-modal[data-consent-host]){overflow:auto!important}",
+  },
+
+  "hizentrahcp.com": {
+    s: "dialog.entry-modal[data-consent-host]{display:none!important}body:has(dialog.entry-modal[data-consent-host]){overflow:auto!important}",
+  },
+
   "iclasspro.com": {
     s: "customer-portal-consent-banner{display:none!important}",
   },
