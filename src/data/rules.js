@@ -21398,6 +21398,10 @@ const rules = {
     s: ".base-Modal-root:has(input[name=email]),#sae-conversational-widget{display:none!important}body:has(.base-Modal-root input[name=email]){overflow:auto!important}",
   },
 
+  "store.nintendo.com": {
+    s: "div.border-b-2:has(>div>div>a[href$=\"/locales\"]){display:none!important}",
+  },
+
   "superintern.ai": {
     s: "#consent[role=dialog]{display:none!important}",
   },
