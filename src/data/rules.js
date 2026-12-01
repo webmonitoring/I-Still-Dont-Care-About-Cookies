@@ -21298,6 +21298,10 @@ const rules = {
     s: "astro-island[props*=\"BEHAVIOURAL\"] #account-portal-authn-modal{display:none !important}html[data-stripes-modal-open=true],html[data-stripes-modal-open=true] body{overflow:auto !important}",
   },
 
+  "bestbuy.com": {
+    s: "#lv-sign-in-toast-overlay{display:none!important}",
+  },
+
   "bloomberg.com": {
     s: "[id^=sp_message_container_],iframe[id^=sp_message_iframe_]{display:none!important}html.sp-message-open{overflow:auto!important}",
   },
