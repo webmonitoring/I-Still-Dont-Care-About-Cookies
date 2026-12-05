@@ -13574,7 +13574,7 @@ const rules = {
   "punpro.com": { s: 'div[class*="CookieSession"]{display:none !important}' },
   "siamsport.co.th": { s: "#popup-ss{display:none !important}" },
   "reddit.com": {
-    s: "#data-protection-consent-wrapper, rpl-dialog-sheet#data-protection-consent-sheet, #data-protection-consent-dialog{display:none!important}.rpl-scroll-lock{overflow: auto !important;}",
+    s: "#data-protection-consent-wrapper, rpl-dialog-sheet#data-protection-consent-sheet, #data-protection-consent-dialog,[id^=\"configured-xpromo-bypassable_xpromo_nsfw\"]{display:none!important}.rpl-scroll-lock{overflow: auto !important;}",
   },
   "reddit.watch": {
     s: ".v-content__wrap > .container > .align-end{display:none !important}",
@@ -21395,8 +21395,16 @@ const rules = {
     s: ".mfp-wrap.wd-promo-popup-wrap,body:has(.wd-promo-popup-wrap)>.mfp-bg{display:none!important}html:has(.wd-promo-popup-wrap){overflow:auto!important;margin-right:0!important}",
   },
 
+  "exness.com": {
+    s: ".MuiDialog-root[data-testid=\"dialog\"]:has(a[href^=\"https://www.exness.org\"]){display:none!important}body:has(.MuiDialog-root[data-testid=\"dialog\"] a[href^=\"https://www.exness.org\"]){overflow:auto!important}",
+  },
+
   "fotonia.ro": {
     s: "#root>div.fixed.bottom-0:has(a[href=\"/politica-confidentialitate\"]){display:none!important}",
+  },
+
+  "friendsandfamily.loreal.mx": {
+    s: "#agp__root{display:none!important}html:has(#agp__root),html:has(#agp__root) body,.agp__frozen{overflow:auto!important}",
   },
 
   "get-thirsty.com": {
