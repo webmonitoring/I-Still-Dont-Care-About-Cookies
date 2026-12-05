@@ -6025,7 +6025,10 @@ const rules = {
   "pof.com": {
     s: "#gatsby-focus-wrapper > div:not([id]) > div{display:none !important}",
   },
-  "boligsiden.dk": { j: "5" },
+  "boligsiden.dk": {
+    s: "div.fixed.inset-x-0.bottom-6:has([style*=\"--bs-save-search-button-gradient\"]){display:none!important}",
+    j: "5",
+  },
   "cfos.de": { j: "5" },
   "newstral.com": { c: 6 },
   "bookchoice.com": { j: "6" },
@@ -21300,6 +21303,22 @@ const rules = {
     s: "astro-island[props*=\"BEHAVIOURAL\"] #account-portal-authn-modal{display:none !important}html[data-stripes-modal-open=true],html[data-stripes-modal-open=true] body{overflow:auto !important}",
   },
 
+  "aristadahcp.com": {
+    s: "dialog#hcp-modal.hcp-attestation-pop-up{display:none!important}body:has(dialog#hcp-modal.hcp-attestation-pop-up[open]){overflow:auto!important}",
+  },
+
+  "artci.ci": {
+    s: ".adp-popup,.adp-popup-overlay{display:none!important}",
+  },
+
+  "artificialintelligenceact.eu": {
+    s: "#feedbackToast{display:none!important}",
+  },
+
+  "ba-sh.com": {
+    s: "#globale_overlay,#globalePopupWrapper{display:none!important}",
+  },
+
   "bestbuy.com": {
     s: "#lv-sign-in-toast-overlay{display:none!important}",
   },
@@ -21320,12 +21339,20 @@ const rules = {
     s: ".xtra-cookie{display:none!important}",
   },
 
+  "cap.cloud.sap": {
+    s: "#app>.dialog-backdrop:has(a[href*=\"matomo.org\"]){display:none!important}",
+  },
+
   "clinicaltrials.gov": {
     s: ".QSIPopOver{display:none!important}",
   },
 
   "cloud.com": {
     s: "aside.dg-consent-banner{display:none!important}",
+  },
+
+  "cnn.com": {
+    s: "#piano-overlay .tp-modal,body:has(#piano-overlay .tp-modal) .tp-backdrop{display:none!important}",
   },
 
   "costco.ca": {
@@ -21336,8 +21363,20 @@ const rules = {
     s: "#one-to-one-initiation,iframe.one-to-one-initiation-popup{display:none!important}",
   },
 
+  "dacardworld.com": {
+    s: "#ltkpopup-overlay,#ltkpopup-container{display:none!important}",
+  },
+
   "datasaur.ai": {
     s: "rawr-consent{display:none !important}",
+  },
+
+  "debranet.com": {
+    s: "[class^=\"cookieConsent_\"]{display:none!important}",
+  },
+
+  "dell.com": {
+    s: "#dell-oocmessage{display:none!important}",
   },
 
   "desgagnes.com": {
@@ -21348,12 +21387,28 @@ const rules = {
     s: "div[class^=\"PostHogSurvey-\"]{display:none!important}",
   },
 
+  "docs.soda.io": {
+    s: "[data-testid=\"cookies-dialog\"][role=\"dialog\"]{display:none!important}",
+  },
+
+  "eu.onovopharma.com": {
+    s: ".mfp-wrap.wd-promo-popup-wrap,body:has(.wd-promo-popup-wrap)>.mfp-bg{display:none!important}html:has(.wd-promo-popup-wrap){overflow:auto!important;margin-right:0!important}",
+  },
+
+  "fotonia.ro": {
+    s: "#root>div.fixed.bottom-0:has(a[href=\"/politica-confidentialitate\"]){display:none!important}",
+  },
+
   "get-thirsty.com": {
     s: "#gm_age_preview_img.gminfoTechmodal{display:none!important}body.gminfotech_scroll{overflow:auto!important}",
   },
 
   "gfi.ai": {
     s: ".gfi-lnav-scrim,.gfi-lnav-flyout{display:none!important}.gfi-lnav.is-open{width:var(--gfi-lnav-rail)!important;box-shadow:none!important}.gfi-lnav.is-open .gfi-lnav__brand{width:54px!important}.gfi-lnav.is-open .gfi-lnav__list,.gfi-lnav.is-open .gfi-lnav__utils{opacity:0!important;visibility:hidden!important}.gfi-lnav.is-open button.gfi-lnav__tab{transform:none!important;background:var(--gfi-lnav-bg-2)!important;color:var(--gfi-lnav-text)!important;border-color:var(--gfi-lnav-line)!important}.gfi-lnav.is-open button.gfi-lnav__burger{opacity:1!important}",
+  },
+
+  "gruv.com": {
+    s: "#omnisend-forms-container [role=\"dialog\"]{display:none!important}",
   },
 
   "halite.no": {
@@ -21384,8 +21439,28 @@ const rules = {
     s: "#pop-convert-app{display:none!important}",
   },
 
+  "kemi.se": {
+    s: "dialog.sv-cookie-consent-modal{display:none!important}body:has(dialog.sv-cookie-consent-modal[open]){overflow:auto!important;position:static!important}",
+  },
+
   "kiddiestore.ro": {
     s: ".fancybox-container.-g-widget-fbHolder,.ckPolicyGomag{display:none!important}body.fancybox-active{overflow:auto!important}body.compensate-for-scrollbar{margin-right:0!important}",
+  },
+
+  "kolbaskowo.pl": {
+    s: "#dhtml_popup{display:none!important}",
+  },
+
+  "luminance.com": {
+    s: ".--framer-cookie-banner-container{display:none!important}",
+  },
+
+  "mickhaigh.com": {
+    s: "shopify-forms-embed[id^=\"app-embed-container-\"]{display:none!important}",
+  },
+
+  "motorcycles.honda.com.au": {
+    s: "nav.sidenav[data-component-sidenav],.sidenav__landing-tooltip,.privacy-warning.acceptonclose{display:none!important}",
   },
 
   "nike.com.hk": {
@@ -21408,8 +21483,20 @@ const rules = {
     s: ".base-Modal-root:has(input[name=email]),#sae-conversational-widget{display:none!important}body:has(.base-Modal-root input[name=email]){overflow:auto!important}",
   },
 
+  "simple.ripley.cl": {
+    s: "#maze-contextual-widget-host{display:none!important}",
+  },
+
+  "soliletsk.ru": {
+    s: "#ym_agree{display:none!important}",
+  },
+
   "store.nintendo.com": {
     s: "div.border-b-2:has(>div>div>a[href$=\"/locales\"]){display:none!important}",
+  },
+
+  "store.nintendo.com.au": {
+    s: "aside.site-switcher-modal{display:none!important}body:has(aside.site-switcher-modal._show) .modals-overlay{display:none!important}body._has-modal:has(aside.site-switcher-modal._show){overflow:auto!important}",
   },
 
   "superintern.ai": {
@@ -21428,6 +21515,14 @@ const rules = {
     s: ".popup-wrapper[popup-default]{display:none!important}",
   },
 
+  "thinkempire.com": {
+    s: ".mfp-wrap:has(#newsletter-popup),body:has(.mfp-wrap #newsletter-popup)>.mfp-bg{display:none!important}html:has(.mfp-wrap #newsletter-popup){overflow:auto!important}",
+  },
+
+  "tokstok.com.br": {
+    s: "[data-testid=\"cookie-consent\"]{display:none!important}",
+  },
+
   "udlejning.cej.dk": {
     s: "#headlessui-portal-root [role=dialog]:has(input[name=marketingAccepted]){display:none!important}html:has(input[name=marketingAccepted]){overflow:auto!important}",
   },
@@ -21436,8 +21531,16 @@ const rules = {
     s: "pandectes-cmp,#pandectes-banner{display:none!important}",
   },
 
+  "ulta.com": {
+    s: ".Nudge[role=\"tooltip\"]{display:none!important}",
+  },
+
   "urbanoutfitters.com": {
     s: ".o-pwa-modal-overlay:has(.c-pwa-reauth-modal){display:none!important}body.is-preventing-body-scroll:has(.c-pwa-reauth-modal){overflow:auto!important;position:static!important}",
+  },
+
+  "violationtrackeruk.goodjobsfirst.org": {
+    s: "#popup-member.is_visible{display:none!important}",
   },
 
   "walmart.com": {
@@ -21446,6 +21549,42 @@ const rules = {
 
   "worldofseeds.com": {
     s: "#fancybox-wrap:has(#newsletter-popup),#fancybox-overlay:has(~#fancybox-wrap #newsletter-popup){display:none!important}",
+  },
+
+  "zalando.at": {
+    s: "[role=\"dialog\"][aria-labelledby=\"language-switcher-tooltip-title\"]{display:none!important}",
+  },
+
+  "zalando.be": {
+    s: "[role=\"dialog\"][aria-labelledby=\"language-switcher-tooltip-title\"]{display:none!important}",
+  },
+
+  "zalando.ch": {
+    s: "[role=\"dialog\"][aria-labelledby=\"language-switcher-tooltip-title\"]{display:none!important}",
+  },
+
+  "zalando.dk": {
+    s: "[role=\"dialog\"][aria-labelledby=\"language-switcher-tooltip-title\"]{display:none!important}",
+  },
+
+  "zalando.fr": {
+    s: "[role=\"dialog\"][aria-labelledby=\"language-switcher-tooltip-title\"]{display:none!important}",
+  },
+
+  "zalando.it": {
+    s: "[role=\"dialog\"][aria-labelledby=\"language-switcher-tooltip-title\"]{display:none!important}",
+  },
+
+  "zalando.nl": {
+    s: "[role=\"dialog\"][aria-labelledby=\"language-switcher-tooltip-title\"]{display:none!important}",
+  },
+
+  "zalando.pl": {
+    s: "[role=\"dialog\"][aria-labelledby=\"language-switcher-tooltip-title\"]{display:none!important}",
+  },
+
+  "zalando.se": {
+    s: "[role=\"dialog\"][aria-labelledby=\"language-switcher-tooltip-title\"]{display:none!important}",
   },
 
 // end of const rules
