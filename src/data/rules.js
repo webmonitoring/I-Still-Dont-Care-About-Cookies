@@ -21352,7 +21352,7 @@ const rules = {
   },
 
   "cnn.com": {
-    s: "#piano-overlay .tp-modal,body:has(#piano-overlay .tp-modal) .tp-backdrop{display:none!important}",
+    s: "#piano-overlay .tp-modal,body:has(#piano-overlay .tp-modal) .tp-backdrop{display:none!important}body.tp-modal-open,html.tp-scroll-prevented{overflow:auto!important;height:auto!important}",
   },
 
   "costco.ca": {
