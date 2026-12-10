@@ -21331,6 +21331,10 @@ const rules = {
     s: "[id^=sp_message_container_],iframe[id^=sp_message_iframe_]{display:none!important}html.sp-message-open{overflow:auto!important}",
   },
 
+  "bmo.com": {
+    s: "[data-global-geo-modal],#persChatbotContainer{display:none!important}body:has([data-global-geo-modal]){position:static!important;width:auto!important}",
+  },
+
   "bloombergindustry.com": {
     s: "div[id^=\"sp_message_container_\"]{display:none!important}html.sp-message-open,html.sp-message-open body{overflow:auto!important}",
   },
