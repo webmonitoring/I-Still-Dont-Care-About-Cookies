@@ -21335,6 +21335,10 @@ const rules = {
     s: "[data-global-geo-modal],#persChatbotContainer{display:none!important}body:has([data-global-geo-modal]){position:static!important;width:auto!important}",
   },
 
+  "tractorsupply.com": {
+    s: ".MuiDialog-root:has(button[aria-label=\"Close sign in popup\"]){display:none!important}body:has(.MuiDialog-root button[aria-label=\"Close sign in popup\"]){overflow:auto!important;padding-right:0!important}",
+  },
+
   "bloombergindustry.com": {
     s: "div[id^=\"sp_message_container_\"]{display:none!important}html.sp-message-open,html.sp-message-open body{overflow:auto!important}",
   },
