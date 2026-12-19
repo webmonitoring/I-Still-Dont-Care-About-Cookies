@@ -21339,6 +21339,10 @@ const rules = {
     s: ".MuiDialog-root:has(button[aria-label=\"Close sign in popup\"]){display:none!important}body:has(.MuiDialog-root button[aria-label=\"Close sign in popup\"]){overflow:auto!important;padding-right:0!important}",
   },
 
+  "community.articulate.com": {
+    s: "[role=\"dialog\"]:has([data-testid=\"EdgeChallengeDialog\"]),[class*=\"modal-backdrop\"]:has(+[role=\"dialog\"] [data-testid=\"EdgeChallengeDialog\"]){display:none!important}body:has([data-testid=\"EdgeChallengeDialog\"]){overflow:auto!important;padding-right:0!important}",
+  },
+
   "bloombergindustry.com": {
     s: "div[id^=\"sp_message_container_\"]{display:none!important}html.sp-message-open,html.sp-message-open body{overflow:auto!important}",
   },
